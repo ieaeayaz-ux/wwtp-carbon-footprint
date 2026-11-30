@@ -1,0 +1,6 @@
+parameter,unit,value,source
+flow_influent,m3/yr,11071530,MUDP 2021 Table 1 p.6
+total_n_influent,kg N/yr,530728,MUDP 2021 Table 1 p.6
+total_n_effluent,kg N/yr,67594,MUDP 2021 Table 1 p.6
+pe_bod,PE,135041,MUDP 2021 Table 1 p.6
+pe_cod,PE,154481,MUDP 2021 Table 1 p.6
