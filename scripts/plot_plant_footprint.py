@@ -10,7 +10,7 @@ steps = [
     ("Reported net\n(operator, S0)", s.loc["S0", "net"]),
     ("Measured N$_2$O\ninstead of factor", s.loc["S1", "net"] - s.loc["S0", "net"]),
     ("Consistent\nAR6 GWPs", s.loc["S2", "net"] - s.loc["S1", "net"]),
-    ("Avoided emissions\nreported separately", -s.loc["S3", "avoided_3B"]),
+    ("Avoided-emission\ncredits removed", -s.loc["S3", "avoided_3B"]),
 ]
 total = s.loc["S3", "gross_1_2_3A"]
 
