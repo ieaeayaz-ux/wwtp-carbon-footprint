@@ -1,6 +1,8 @@
 # Carbon footprint of a wastewater treatment plant: standard factors vs measurements
 
-**Question:** How well do standard emission factors estimate the nitrous oxide (N₂O) emissions of a real wastewater treatment plant (part 1), and how does that change the plant's reported carbon footprint (part 2)? Case study: Marselisborg wastewater treatment plant, Aarhus, Denmark, 2019.
+**Question:** How well do standard emission factors estimate the nitrous oxide (N₂O) emissions of a real wastewater treatment plant (part 1), and how does that change the plant's reported carbon footprint (part 2)? Case study: Marselisborg wastewater treatment plant, Aarhus, Denmark, 2019. 
+
+
 **Part 1 result (N₂O):** For the same plant and year, the choice of emission factor changes the estimated N₂O emission by a factor of 5. The Danish standard method (DANVA 2012) underestimates the measured emission by 56%, and the IPCC 2019 default overestimates it by a factor of 2.2. The Danish 0.84% factor comes closest (16% above the measurement), but Marselisborg is one of the five plants it was derived from, so this is not an independent test (see Limitations).
 
 ![N2O method comparison](figures/n2o_method_comparison.png)
