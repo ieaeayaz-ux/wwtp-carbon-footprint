@@ -10,7 +10,7 @@ EF_INFLUENT_KG_N2O_PER_T_N = 4.99     # Scope 1: N2O formed in the plant
 EF_EFFLUENT_KG_N2O_PER_KG_N = 0.0157  # Scope 3: N2O formed in the receiving water
 
 # Emission factors in % N2O-N of influent total N
-EF_DANISH_PCT = 0.84  # MUDP N2O monitoring, 9 Danish plants, 2018-2020
+EF_DANISH_PCT = 0.84  # Miljostyrelsen (2020): load-weighted mean of 5 bottom-aerated plants, incl. Marselisborg
 EF_IPCC_PCT = 1.6     # IPCC 2019 Refinement, Vol. 5, Ch. 6, Tier 1 default
 
 # Measured whole-plant N2O, Marselisborg, Oct 2018 - Jan 2020, MUDP (2021) Table 4
