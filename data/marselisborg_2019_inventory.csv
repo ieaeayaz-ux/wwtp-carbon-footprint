@@ -1,0 +1,16 @@
+item,scope,amount_per_m3,amount_unit,ef,ef_unit,source
+n2o_plant,1,0.00023923524664364333,kg N2O/m3,298,kg CO2e/kg N2O,Farago 2022 Table B.3 2019
+n2o_outlet,1,9.58649780531249e-05,kg N2O/m3,298,kg CO2e/kg N2O,Farago 2022 Table B.3 2019
+ch4_plant,1,4.007324796471382e-06,kg CH4/m3,23,kg CO2e/kg CH4,Farago 2022 Table B.3 2019
+electricity_import,2,0.30763708973200865,kWh/m3,0.1863157894736842,kg CO2e/kWh,Farago 2022 Table B.3 2019
+lubricating_oil,3A,0.0003161698283649503,liter/m3,3.056,kg CO2e/liter,Farago 2022 Table B.3 2019
+iron_chloride,3A,8.223667570009034e-05,t/m3,0.082,t CO2e/t,Farago 2022 Table B.3 2019
+naoh,3A,3.554317539501176e-06,m3/m3,0.335,t CO2e/m3,Farago 2022 Table B.3 2019
+liquid_polymer,3A,0.006856368563685637,liter/m3,0.00013313,t CO2e/liter,Farago 2022 Table B.3 2019
+magnesium_chloride,3A,2.168021680216802e-06,t/m3,0.377,t CO2e/t,Farago 2022 Table B.3 2019
+formic_acid,3A,2.0957542908762423e-08,m3/m3,2.2,t CO2e/m3,Farago 2022 Table B.3 2019
+sludge_composting,3A,0.00013208005912786403,t TS/m3,0.458,t CO2e/t TS,Farago 2022 Table B.3 2019
+electricity_export,3B,-0.4016737127371274,kWh/m3,0.1863157894736842,kg CO2e/kWh,Farago 2022 Table B.3 2019
+heat_export,3B,-0.13281809325088417,kWh/m3,0.0275,kg CO2e/kWh,Farago 2022 Table B.3 2019
+sludge_fertiliser,3B,4.1573274205469335e-05,t TS/m3,-0.139,t CO2e/t TS,Farago 2022 Table B.3 2019
+sludge_leca,3B,9.58829268292683e-05,t TS/m3,-1.405985,t CO2e/t TS,Farago 2022 Table B.3 2019
